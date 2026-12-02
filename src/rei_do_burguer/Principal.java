@@ -23,7 +23,7 @@ public class Principal {
 				System.out.println("1-Hamburgueres");
 				System.out.println("2-Bebidas");
 				System.out.println("3-Sobremesas");
-				System.out.println("4-Acompanhametos");
+				System.out.println("4-Acompanhamentos");
 				System.out.println("5-Sair");
 				item = sc.nextInt();
 				if (item == 1) {
